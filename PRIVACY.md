@@ -2,7 +2,7 @@
 
 [العربية](PRIVACY.ar.md) · [Back to Baisa](README.md)
 
-This policy applies to Baisa 2.1.0 for Android and Baisa 1.1.0 for iPhone. The iPhone version has no cloud backup and does not look for updates, so only the first two sections below apply to it.
+This policy applies to Baisa 2.1.0 and later for Android and Baisa 1.1.0 for iPhone. The iPhone version has no cloud backup and does not look for updates, so only the first two sections below apply to it.
 
 ## Data on your phone
 
