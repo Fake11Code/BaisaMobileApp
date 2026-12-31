@@ -14,7 +14,7 @@
 
 ## About
 
-Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to the next. It can read payment messages from your bank and add them to your budgets. Everything stays on your phone.
+Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to the next. It can read payment messages from your bank and add them to your budgets. Your data is kept on your phone, and on Android you can also save a copy to the cloud.
 
 ## Features
 
@@ -23,6 +23,8 @@ Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to 
 - **Budgets:** set a limit per category and get an alert at 80% and at the limit.
 - **Jamiya, installments and debts:** track payments and your payout month, with a reminder on each due day.
 - **Several accounts:** link each account to its bank and record transfers between them.
+- **Cloud backup (Android, optional):** sign in with Google to save your data and get it back on a new phone.
+- **Update notices (Android):** Baisa tells you when a new version is available here.
 - **Arabic and English:** switch at any time. Amounts can be hidden with one tap.
 
 Bank messages are recognised from Bank Muscat, Sohar International, National Bank of Oman (NBO) and Bank Dhofar.
@@ -31,7 +33,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-1.1.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.1.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.1.0/Baisa-2.1.0-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Release notes and checksums are on the [Releases page](https://github.com/Fake11Code/BaisaMobileApp/releases). Download Baisa only from this repository.
@@ -88,19 +90,33 @@ On iPhone, every payment waits for you to confirm it. You can also add a payment
 ## First-time setup
 
 1. Choose Arabic or English.
-2. Choose your salary day.
-3. Enter an account name and its current balance.
-4. On the Home screen, add a budget for each category you want to watch.
-5. If you have more than one account, open **Settings**, add them and choose the bank for each one.
+2. On Android, choose **Continue with Google** to use cloud backup, or **Use without an account**. If your account already has a copy, it is restored and the setup ends here.
+3. Choose your salary day.
+4. Enter an account name and its current balance.
+5. On the Home screen, add a budget for each category you want to watch.
+6. If you have more than one account, open **Settings**, add them and choose the bank for each one.
+
+## Cloud backup
+
+Available on Android from version 2.1.0. It is off until you sign in with Google, on the welcome page or in **Settings → Cloud backup**.
+
+- It saves your accounts, budgets, jamiya, debts and the last 12 months of transactions. Older transactions stay on your phone only.
+- To move to a new phone, install Baisa and sign in with the same Google account.
+- Use one phone at a time. If another phone has saved to the same account, Baisa asks which data to keep.
+- To delete the copy, open **Settings → Cloud backup → Delete cloud data and account**. Deleting the app does not delete the copy.
+
+> [!WARNING]
+> Without cloud backup, deleting the app or losing the phone erases your data. The iPhone version does not have cloud backup yet.
 
 ## Privacy
 
-- **Your data stays on your phone.** Baisa has no accounts, advertising or tracking.
-- **No internet access on Android.** The app does not request the internet permission, so it cannot send your data anywhere.
+- **You choose whether to use the cloud.** Without signing in, your financial data stays on your phone.
+- **The text of bank messages is never uploaded.** With cloud backup, the amount, shop name and date of each payment are saved as part of your transactions.
+- **The developer could technically access cloud data.** The copy is stored with Google Firebase. Other users cannot open it, but it is not end-to-end encrypted.
+- **No advertising or tracking.** On Android, Baisa contacts GitHub to look for new versions and sends none of your data with that request.
 - **SMS access is optional.** Everything else works without it.
 
-> [!WARNING]
-> There is no backup yet. Deleting the app or losing the phone erases your data.
+Read the full [privacy policy](PRIVACY.md).
 
 ## Known limitations
 
@@ -109,7 +125,11 @@ On iPhone, every payment waits for you to confirm it. You can also add a payment
 
 ## Updating
 
-Download the new file and install it over the existing app. Your data stays. If the phone refuses the update, do not uninstall Baisa; [report the problem](https://github.com/Fake11Code/BaisaMobileApp/issues) first.
+**Android 2.1.0 or later:** when a new version is available, a card appears on the Home screen. Tap **Download**, open the file and tap **Update**. You can also use **Settings → Check for updates**.
+
+**Android 1.1.0 and iPhone:** download the new file from this page and install it over the existing app.
+
+Your data stays. If the phone refuses the update, do not uninstall Baisa; [report the problem](https://github.com/Fake11Code/BaisaMobileApp/issues) first.
 
 ## Support
 
