@@ -26,6 +26,7 @@ Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to 
 - **Cloud backup (Android, optional):** sign in with Google to save your data and get it back on a new phone.
 - **Update notices (Android):** Baisa tells you when a new version is available here.
 - **Light and dark mode (Android):** choose one, or follow the phone.
+- **Omani rial sign (Android):** amounts show the official rial sign. You can switch to the letters OMR in Settings.
 - **Arabic and English:** switch at any time. Amounts can be hidden with one tap; on Android they stay hidden until you show them again.
 
 Bank messages are recognised from Bank Muscat, Sohar International, National Bank of Oman (NBO) and Bank Dhofar.
@@ -34,7 +35,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.2.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.2.0/Baisa-2.2.0-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.3.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.0/Baisa-2.3.0-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Release notes and checksums are on the [Releases page](https://github.com/Fake11Code/BaisaMobileApp/releases). Download Baisa only from this repository.
