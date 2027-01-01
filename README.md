@@ -35,7 +35,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.3.1-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.1/Baisa-2.3.1-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.3.2-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.2/Baisa-2.3.2-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Release notes and checksums are on the [Releases page](https://github.com/Fake11Code/BaisaMobileApp/releases). Download Baisa only from this repository.
