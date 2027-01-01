@@ -35,8 +35,10 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.3.3-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.3/Baisa-2.3.3-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.3.4-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.4/Baisa-2.3.4-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
+
+Once installed, Baisa downloads later updates in a smaller file made for your phone.
 
 Release notes and checksums are on the [Releases page](https://github.com/Fake11Code/BaisaMobileApp/releases). Download Baisa only from this repository.
 
@@ -129,7 +131,7 @@ Read the full [privacy policy](PRIVACY.md).
 
 **Android 2.3.3 or later:** when a new version is available, a card appears on the Home screen. Tap **Update**. Baisa installs the new version and closes for a moment. The first time, Android asks you to turn on **Allow from this source**. You can also use **Settings → Check for updates**.
 
-**Android 2.1.0 to 2.3.3:** tap **Download** on the card, open the file and tap **Update**.
+**Android 2.1.0 to 2.3.2:** tap **Download** on the card, open the file and tap **Update**.
 
 **Android 1.1.0 and iPhone:** download the new file from this page and install it over the existing app.
 
