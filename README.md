@@ -8,7 +8,7 @@
 
 [Download](#download) · [Install on Android](#install-on-android) · [Install on iPhone](#install-on-iphone) · [Privacy](#privacy) · [العربية](README.ar.md)
 
-<img src="images/home-en.png" width="24%" alt="Home screen in dark mode"> <img src="images/home-light-en.png" width="24%" alt="Home screen in light mode"> <img src="images/confirm-en.png" width="24%" alt="Confirming a payment read from a bank message"> <img src="images/jamiya-en.png" width="24%" alt="Jamiya and debts">
+<img src="images/home-en.png" width="24%" alt="Home screen in dark mode"> <img src="images/home-light-en.png" width="24%" alt="Home screen in light mode"> <img src="images/confirm-en.png" width="24%" alt="Confirming a payment read from a bank message"> <img src="images/bills-en.png" width="24%" alt="Monthly bills and jamiya">
 
 </div>
 
@@ -25,6 +25,7 @@ Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to 
 - **Budgets:** set a limit per category and get an alert at 80% and at the limit.
 - **Monthly bills (Android):** add rent, internet, electricity and more, get a reminder on the due day, and mark each one as paid.
 - **Weekly and monthly reports (Android):** a short story showing what you spent and where it went.
+- **Earlier months and filters (Android):** look back at any salary month, and filter transactions by category, account, date and amount.
 - **Jamiya, installments and debts:** track payments and your payout month, with a reminder on each due day.
 - **Several accounts:** link each account to its bank and record transfers between them.
 - **Cloud backup (Android, optional):** sign in with Google to save your data and get it back on a new phone.
@@ -39,7 +40,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.8.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.8.0/Baisa-2.8.0-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.9.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.9.0/Baisa-2.9.0-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Once installed, Baisa downloads later updates in a smaller file made for your phone.
