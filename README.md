@@ -24,7 +24,7 @@ Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to 
 - **Jamiya, installments and debts:** track payments and your payout month, with a reminder on each due day.
 - **Several accounts:** link each account to its bank and record transfers between them.
 - **Cloud backup (Android, optional):** sign in with Google to save your data and get it back on a new phone.
-- **One-tap updates (Android):** Baisa tells you when a new version is available here, and installs it when you tap **Update**.
+- **One-tap updates (Android):** Baisa tells you when a new version is available here, and installs it when you tap **Update**. After each update, a short note shows what is new.
 - **Light and dark mode (Android):** choose one, or follow the phone.
 - **Omani rial sign (Android):** amounts show the official rial sign. You can switch to the letters OMR in Settings.
 - **Arabic and English:** switch at any time. Amounts can be hidden with one tap; on Android they stay hidden until you show them again.
@@ -35,7 +35,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.3.4-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.4/Baisa-2.3.4-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.5.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.5.0/Baisa-2.5.0-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Once installed, Baisa downloads later updates in a smaller file made for your phone.
@@ -52,7 +52,7 @@ Release notes and checksums are on the [Releases page](https://github.com/Fake11
 
 ### Turn on automatic payments
 
-1. On the Home screen, find **Add payments automatically** and tap **Turn on**. You can also use **Settings → Bank messages**.
+1. On the Home screen, find **Add payments automatically** and tap **Turn on**. You can also use **Settings → Read bank messages**.
 2. Allow SMS access.
 3. Choose whether to add new payments only, or this salary cycle's payments too. Choose **New ones only** if the balance you entered already includes the earlier payments.
 
@@ -98,7 +98,7 @@ On iPhone, every payment waits for you to confirm it. You can also add a payment
 3. Choose your salary day.
 4. Enter an account name and its current balance.
 5. On the Home screen, add a budget for each category you want to watch.
-6. If you have more than one account, open **Settings**, add them and choose the bank for each one.
+6. If you have more than one account, open **Settings → Accounts**, add them and choose the bank for each one.
 
 ## Cloud backup
 
@@ -129,7 +129,7 @@ Read the full [privacy policy](PRIVACY.md).
 
 ## Updating
 
-**Android 2.3.3 or later:** when a new version is available, a card appears on the Home screen. Tap **Update**. Baisa installs the new version and closes for a moment. The first time, Android asks you to turn on **Allow from this source**. You can also use **Settings → Check for updates**.
+**Android 2.3.3 or later:** when a new version is available, a card appears on the Home screen. Tap **Update**. Baisa installs the new version and closes for a moment. The first time, Android asks you to turn on **Allow from this source**. You can also use the version row at the bottom of **Settings**.
 
 **Android 2.1.0 to 2.3.2:** tap **Download** on the card, open the file and tap **Update**.
 
