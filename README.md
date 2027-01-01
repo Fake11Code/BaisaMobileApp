@@ -20,6 +20,8 @@ Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to 
 
 - **Salary cycle:** balances, spending and budgets run from salary day to salary day, not by calendar month.
 - **Payments from bank messages:** Baisa reads the amount and shop from the bank's SMS. Unclear payments wait for you to confirm them, and Baisa remembers the category you choose for each shop.
+- **Safe to spend per day (Android):** see how much you can spend each day until your salary, after the payments still to come.
+- **Daily and weekly limits (Android):** get an alert at 80% and at the limit.
 - **Budgets:** set a limit per category and get an alert at 80% and at the limit.
 - **Jamiya, installments and debts:** track payments and your payout month, with a reminder on each due day.
 - **Several accounts:** link each account to its bank and record transfers between them.
@@ -35,7 +37,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.5.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.5.0/Baisa-2.5.0-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.6.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.6.0/Baisa-2.6.0-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Once installed, Baisa downloads later updates in a smaller file made for your phone.
