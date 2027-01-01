@@ -23,6 +23,7 @@ Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to 
 - **Safe to spend per day (Android):** see how much you can spend each day until your salary, after the payments still to come.
 - **Daily and weekly limits (Android):** get an alert at 80% and at the limit.
 - **Budgets:** set a limit per category and get an alert at 80% and at the limit.
+- **Monthly bills (Android):** add rent, internet, electricity and more, get a reminder on the due day, and mark each one as paid.
 - **Jamiya, installments and debts:** track payments and your payout month, with a reminder on each due day.
 - **Several accounts:** link each account to its bank and record transfers between them.
 - **Cloud backup (Android, optional):** sign in with Google to save your data and get it back on a new phone.
@@ -37,7 +38,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.6.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.6.0/Baisa-2.6.0-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.7.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.7.0/Baisa-2.7.0-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Once installed, Baisa downloads later updates in a smaller file made for your phone.
@@ -106,7 +107,7 @@ On iPhone, every payment waits for you to confirm it. You can also add a payment
 
 Available on Android from version 2.1.0. It is off until you sign in with Google, on the welcome page or in **Settings → Cloud backup**.
 
-- It saves your accounts, budgets, jamiya, debts and the last 12 months of transactions. Older transactions stay on your phone only.
+- It saves your accounts, budgets, bills, jamiya, debts and the last 12 months of transactions. Older transactions stay on your phone only.
 - To move to a new phone, install Baisa and sign in with the same Google account.
 - Use one phone at a time. If another phone has saved to the same account, Baisa asks which data to keep.
 - To delete the copy, open **Settings → Cloud backup → Delete cloud data and account**. Deleting the app does not delete the copy.
