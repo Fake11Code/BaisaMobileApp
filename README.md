@@ -24,7 +24,7 @@ Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to 
 - **Jamiya, installments and debts:** track payments and your payout month, with a reminder on each due day.
 - **Several accounts:** link each account to its bank and record transfers between them.
 - **Cloud backup (Android, optional):** sign in with Google to save your data and get it back on a new phone.
-- **Update notices (Android):** Baisa tells you when a new version is available here.
+- **One-tap updates (Android):** Baisa tells you when a new version is available here, and installs it when you tap **Update**.
 - **Light and dark mode (Android):** choose one, or follow the phone.
 - **Omani rial sign (Android):** amounts show the official rial sign. You can switch to the letters OMR in Settings.
 - **Arabic and English:** switch at any time. Amounts can be hidden with one tap; on Android they stay hidden until you show them again.
@@ -35,7 +35,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.3.2-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.2/Baisa-2.3.2-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.3.3-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.3/Baisa-2.3.3-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Release notes and checksums are on the [Releases page](https://github.com/Fake11Code/BaisaMobileApp/releases). Download Baisa only from this repository.
@@ -127,7 +127,9 @@ Read the full [privacy policy](PRIVACY.md).
 
 ## Updating
 
-**Android 2.1.0 or later:** when a new version is available, a card appears on the Home screen. Tap **Download**, open the file and tap **Update**. You can also use **Settings → Check for updates**.
+**Android 2.3.3 or later:** when a new version is available, a card appears on the Home screen. Tap **Update**. Baisa installs the new version and closes for a moment. The first time, Android asks you to turn on **Allow from this source**. You can also use **Settings → Check for updates**.
+
+**Android 2.1.0 to 2.3.3:** tap **Download** on the card, open the file and tap **Update**.
 
 **Android 1.1.0 and iPhone:** download the new file from this page and install it over the existing app.
 
