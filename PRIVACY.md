@@ -6,7 +6,7 @@ This policy applies to Baisa 2.1.0 and later for Android and Baisa 1.1.0 for iPh
 
 ## Data on your phone
 
-Baisa stores the accounts, balances, transactions, budgets, jamiya and debts that you enter, and the payments it reads from bank messages. Unless you turn on cloud backup, Baisa does not send this data anywhere. Deleting the app erases it from the phone.
+Baisa stores the accounts, balances, transactions, budgets, bills, jamiya and debts that you enter, and the payments it reads from bank messages. Unless you turn on cloud backup, Baisa does not send this data anywhere. Deleting the app erases it from the phone.
 
 ## Bank messages
 
@@ -19,8 +19,8 @@ Cloud backup starts only when you sign in with Google. It uses Firebase, a Googl
 **What is saved**
 
 - Your accounts: the names, banks and balances you entered
-- Your budgets, jamiya and debts, including their names and payments
-- Transactions from this month and the 12 months before it: amount, type, category, name or shop, date, and whether it came from a message. Older payments are kept only if they belong to a jamiya or debt.
+- Your budgets, bills, jamiya and debts, including their names and payments
+- Transactions from this month and the 12 months before it: amount, type, category, name or shop, date, and whether it came from a message. Older payments are kept only if they belong to a bill, jamiya or debt.
 - The category you chose for each shop, your salary day and your language
 - Details of your Google account that Firebase keeps for sign-in, such as your name, email address and profile picture
 

@@ -24,6 +24,7 @@ Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to 
 - **Daily and weekly limits (Android):** get an alert at 80% and at the limit.
 - **Budgets:** set a limit per category and get an alert at 80% and at the limit.
 - **Monthly bills (Android):** add rent, internet, electricity and more, get a reminder on the due day, and mark each one as paid.
+- **Weekly and monthly reports (Android):** a short story showing what you spent and where it went.
 - **Jamiya, installments and debts:** track payments and your payout month, with a reminder on each due day.
 - **Several accounts:** link each account to its bank and record transfers between them.
 - **Cloud backup (Android, optional):** sign in with Google to save your data and get it back on a new phone.
@@ -38,7 +39,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.7.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.7.0/Baisa-2.7.0-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-2.8.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.8.0/Baisa-2.8.0-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Once installed, Baisa downloads later updates in a smaller file made for your phone.
