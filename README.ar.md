@@ -37,7 +37,7 @@
 
 | الهاتف | المتطلبات | الحالة | الملف |
 |---|---|---|---|
-| **أندرويد** | أندرويد 7.0 أو أحدث | متاح | [Baisa-2.3.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.0/Baisa-2.3.0-Android.apk) |
+| **أندرويد** | أندرويد 7.0 أو أحدث | متاح | [Baisa-2.3.1-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.3.1/Baisa-2.3.1-Android.apk) |
 | **آيفون** | ‏iOS 13 أو أحدث، وإضافة العمليات تلقائياً تحتاج iOS 17 أو أحدث | نسخة تجريبية | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 تجد تفاصيل الإصدار ورموز التحقق في [صفحة الإصدارات](https://github.com/Fake11Code/BaisaMobileApp/releases). لا تحمّل بيسة إلا من هذه الصفحة.
