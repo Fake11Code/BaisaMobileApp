@@ -8,7 +8,7 @@
 
 [Download](#download) · [Install on Android](#install-on-android) · [Install on iPhone](#install-on-iphone) · [Privacy](#privacy) · [العربية](README.ar.md)
 
-<img src="images/home-en.png" width="24%" alt="Home screen in dark mode"> <img src="images/home-light-en.png" width="24%" alt="Home screen in light mode"> <img src="images/confirm-en.png" width="24%" alt="Confirming a payment read from a bank message"> <img src="images/bills-en.png" width="24%" alt="Monthly bills and jamiya">
+<img src="images/home-en.png" width="24%" alt="Home screen"> <img src="images/surplus-en.png" width="24%" alt="Money left over from the monthly budget"> <img src="images/confirm-en.png" width="24%" alt="Confirming a payment read from a bank message"> <img src="images/bills-en.png" width="24%" alt="Monthly bills and jamiya">
 
 </div>
 
@@ -20,12 +20,14 @@ Baisa tracks what you earn, spend and owe in Omani rial, from one salary day to 
 
 - **Salary cycle:** balances, spending and budgets run from salary day to salary day, not by calendar month.
 - **Payments from bank messages:** Baisa reads the amount and shop from the bank's SMS. Unclear payments wait for you to confirm them, and Baisa remembers the category you choose for each shop.
-- **Safe to spend per day (Android):** see how much you can spend each day until your salary, after the payments still to come.
+- **Safe to spend per day (Android):** see how much you can spend each day until your salary, after the payments still to come. Work it out from all your accounts, from the accounts you choose, or from a monthly amount.
+- **Money left over (Android):** when you stay inside your weekly or monthly budget, your report celebrates it. Add what is left to the new month or put it in a savings account, by hand or automatically.
 - **Daily and weekly limits (Android):** get an alert at 80% and at the limit.
 - **Budgets:** set a limit per category and get an alert at 80% and at the limit.
 - **Monthly bills (Android):** add rent, internet, electricity and more, get a reminder on the due day, and mark each one as paid.
 - **Weekly and monthly reports (Android):** a short story showing what you spent and where it went.
 - **Earlier months and filters (Android):** look back at any salary month, and filter transactions by category, account, date and amount.
+- **How Baisa behaves (Android):** one part of Settings for everything Baisa does by itself.
 - **Jamiya, installments and debts:** track payments and your payout month, with a reminder on each due day.
 - **Several accounts:** link each account to its bank and record transfers between them.
 - **Cloud backup (Android, optional):** sign in with Google to save your data and get it back on a new phone.
@@ -40,7 +42,7 @@ Bank messages are recognised from Bank Muscat, Sohar International, National Ban
 
 | Phone | Requires | Status | File |
 |---|---|---|---|
-| **Android** | Android 7.0 or later | Released | [Baisa-2.9.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v2.9.0/Baisa-2.9.0-Android.apk) |
+| **Android** | Android 7.0 or later | Released | [Baisa-3.0.0-Android.apk](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v3.0.0/Baisa-3.0.0-Android.apk) |
 | **iPhone** | iOS 13 or later; automatic payments need iOS 17 or later | Preview | [Baisa-1.1.0-iPhone.ipa](https://github.com/Fake11Code/BaisaMobileApp/releases/download/v1.1.0/Baisa-1.1.0-iPhone.ipa) |
 
 Once installed, Baisa downloads later updates in a smaller file made for your phone.
@@ -121,6 +123,7 @@ Available on Android from version 2.1.0. It is off until you sign in with Google
 
 - **You choose whether to use the cloud.** Without signing in, your financial data stays on your phone.
 - **The text of bank messages is never uploaded.** With cloud backup, the amount, shop name and date of each payment are saved as part of your transactions.
+- **You choose how long message text is kept (Android).** Baisa can delete its copy right away, after a week, after a month, or never. Messages in your phone's own messaging app are not changed.
 - **The developer could technically access cloud data.** The copy is stored with Google Firebase. Other users cannot open it, but it is not end-to-end encrypted.
 - **No advertising or tracking.** On Android, Baisa contacts GitHub to look for new versions and sends none of your data with that request.
 - **SMS access is optional.** Everything else works without it.
@@ -130,7 +133,7 @@ Read the full [privacy policy](PRIVACY.md).
 ## Known limitations
 
 - Banks do not publish the wording of their messages and may change it, so some payments may be missed or misread. Compare your balance with your bank from time to time.
-- Baisa is a tracking tool. It does not connect to your bank and cannot move money.
+- Baisa is a tracking tool. It does not connect to your bank and cannot move money. Savings are recorded in Baisa only, so move the money in your bank app yourself.
 
 ## Updating
 

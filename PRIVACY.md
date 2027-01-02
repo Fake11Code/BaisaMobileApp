@@ -12,6 +12,8 @@ Baisa stores the accounts, balances, transactions, budgets, bills, jamiya and de
 
 Reading messages is optional. On Android it needs the SMS permission, which you can remove at any time in the phone's settings. On iPhone you choose which messages the Shortcuts app passes to Baisa. Messages are read on the phone, and their text is never uploaded.
 
+Baisa keeps a copy of the text with the payment on your phone. On Android, from version 3.0.0, you can choose in **Settings → How Baisa behaves** to delete this copy right away, after a week, after a month, or never. A payment that is waiting for you to confirm it keeps its message until you do. Messages in your phone's own messaging app are not changed.
+
 ## Cloud backup (Android, optional)
 
 Cloud backup starts only when you sign in with Google. It uses Firebase, a Google service.
@@ -21,7 +23,8 @@ Cloud backup starts only when you sign in with Google. It uses Firebase, a Googl
 - Your accounts: the names, banks and balances you entered
 - Your budgets, bills, jamiya and debts, including their names and payments
 - Transactions from this month and the 12 months before it: amount, type, category, name or shop, date, and whether it came from a message. Older payments are kept only if they belong to a bill, jamiya or debt.
-- The category you chose for each shop, your salary day and your language
+- The category you chose for each shop, your salary day, your language and your other choices in Settings, such as limits and automatic actions
+- What was left over from your budget in a month, and what you did with it
 - Details of your Google account that Firebase keeps for sign-in, such as your name, email address and profile picture
 
 **What is not saved:** the text of bank messages.
